@@ -1,0 +1,104 @@
+{
+  "faqs": [
+    {
+      "question": "How do I apply for an internship?",
+      "answer": "Visit the careers portal, create an account, and submit your application online."
+    },
+    {
+      "question": "What are the eligibility requirements for internships?",
+      "answer": "Applicants must be enrolled in a degree program or have recently graduated, depending on the internship requirements."
+    },
+    {
+      "question": "Can international students apply for internships?",
+      "answer": "Yes, international students may apply if they meet visa and work authorization requirements."
+    },
+    {
+      "question": "When do internship applications open?",
+      "answer": "Applications typically open three to four months before the internship start date."
+    },
+    {
+      "question": "Can I apply for multiple internship positions?",
+      "answer": "Yes, candidates may apply for multiple positions that match their skills and interests."
+    },
+    {
+      "question": "How can I track my application status?",
+      "answer": "You can track your application through the careers portal under the 'My Applications' section."
+    },
+    {
+      "question": "What documents are required for the application?",
+      "answer": "A resume, cover letter, academic transcript, and any requested certifications are typically required."
+    },
+    {
+      "question": "Do I need prior work experience to apply?",
+      "answer": "Most internships do not require prior work experience, but relevant projects and skills are beneficial."
+    },
+    {
+      "question": "How long does the selection process take?",
+      "answer": "The selection process usually takes two to six weeks depending on the number of applicants."
+    },
+    {
+      "question": "Will I receive confirmation after submitting my application?",
+      "answer": "Yes, an email confirmation is sent once your application is successfully submitted."
+    },
+    {
+      "question": "Do interns receive a salary?",
+      "answer": "Yes, most internships offer competitive compensation based on the role and location."
+    },
+    {
+      "question": "How often are interns paid?",
+      "answer": "Interns are generally paid on a biweekly or monthly basis according to company payroll policies."
+    },
+    {
+      "question": "Are interns eligible for bonuses?",
+      "answer": "Interns are typically not eligible for bonuses unless specified in their internship agreement."
+    },
+    {
+      "question": "Do interns receive health insurance benefits?",
+      "answer": "Eligibility for health insurance depends on the internship duration and local regulations."
+    },
+    {
+      "question": "Are interns eligible for transportation allowances?",
+      "answer": "Some internship programs provide transportation stipends or reimbursements."
+    },
+    {
+      "question": "Do interns get free meals or snacks?",
+      "answer": "Many companies provide complimentary snacks and may offer meal allowances."
+    },
+    {
+      "question": "Can interns access company facilities?",
+      "answer": "Yes, interns generally have access to facilities such as cafeterias, libraries, and recreational areas."
+    },
+    {
+      "question": "Are interns invited to company events?",
+      "answer": "Yes, interns are often encouraged to participate in networking events and company activities."
+    },
+    {
+      "question": "Do interns receive learning and development opportunities?",
+      "answer": "Yes, interns often have access to workshops, training sessions, and mentorship programs."
+    },
+    {
+      "question": "Can an internship lead to a full-time job offer?",
+      "answer": "High-performing interns may be considered for full-time opportunities after graduation."
+    },
+    {
+      "question": "What are the standard working hours for interns?",
+      "answer": "Standard internship hours are usually 9:00 AM to 5:00 PM, Monday through Friday."
+    },
+    {
+      "question": "Can interns work remotely?",
+      "answer": "Remote work availability depends on the role and company policy."
+    },
+    {
+      "question": "Are flexible work schedules available?",
+      "answer": "Some internship programs offer flexible scheduling with manager approval."
+    },
+    {
+      "question": "How many hours per week do interns work?",
+      "answer": "Full-time interns typically work 40 hours per week, while part-time interns may work 20 hours."
+    },
+    {
+      "question": "Can interns work overtime?",
+      "answer": "Overtime is generally discouraged and may require prior approval from the supervisor."
+    }
+  ]
+}

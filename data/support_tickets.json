@@ -1,0 +1,254 @@
+{
+  "tickets": [
+    {
+      "id": 1,
+      "question": "I forgot my internship portal password.",
+      "answer": "Use the 'Forgot Password' option on the login page and follow the reset instructions sent to your email."
+    },
+    {
+      "id": 2,
+      "question": "I cannot log into the internship portal.",
+      "answer": "Verify your credentials and clear your browser cache. If the issue persists, contact technical support."
+    },
+    {
+      "id": 3,
+      "question": "My application status is not visible.",
+      "answer": "Check the 'My Applications' section. If it remains unavailable after 24 hours, contact recruitment support."
+    },
+    {
+      "id": 4,
+      "question": "I did not receive an application confirmation email.",
+      "answer": "Check your spam folder. If no email is found, contact recruitment support to verify your application."
+    },
+    {
+      "id": 5,
+      "question": "I uploaded the wrong resume.",
+      "answer": "Update your application with the correct resume before the application deadline."
+    },
+    {
+      "id": 6,
+      "question": "My transcript upload failed.",
+      "answer": "Ensure the file is in PDF format and under the maximum size limit before re-uploading."
+    },
+    {
+      "id": 7,
+      "question": "I cannot submit my internship application.",
+      "answer": "Verify that all required fields are completed and all mandatory documents are uploaded."
+    },
+    {
+      "id": 8,
+      "question": "My interview invitation email is missing.",
+      "answer": "Check your spam folder and verify your registered email address."
+    },
+    {
+      "id": 9,
+      "question": "I need to reschedule my interview.",
+      "answer": "Contact the recruiter immediately using the contact information provided in your interview invitation."
+    },
+    {
+      "id": 10,
+      "question": "I accidentally declined my interview invitation.",
+      "answer": "Contact the recruitment team as soon as possible to request a correction."
+    },
+    {
+      "id": 11,
+      "question": "I have not received onboarding instructions.",
+      "answer": "Onboarding instructions are typically sent one week before the start date. Contact HR if not received."
+    },
+    {
+      "id": 12,
+      "question": "My mentor has not contacted me yet.",
+      "answer": "Mentor assignments are finalized during onboarding. Contact intern support if no contact is received."
+    },
+    {
+      "id": 13,
+      "question": "I do not know who my supervisor is.",
+      "answer": "Supervisor information is available in the onboarding portal or through HR."
+    },
+    {
+      "id": 14,
+      "question": "I cannot access the company email account.",
+      "answer": "Contact IT support and verify that your account has been activated."
+    },
+    {
+      "id": 15,
+      "question": "My employee ID badge is not working.",
+      "answer": "Visit the security office to verify and reactivate your badge."
+    },
+    {
+      "id": 16,
+      "question": "I have not received my ID badge.",
+      "answer": "Check with HR or the security office regarding badge processing status."
+    },
+    {
+      "id": 17,
+      "question": "My workstation is not ready.",
+      "answer": "Contact your supervisor and IT support to expedite setup."
+    },
+    {
+      "id": 18,
+      "question": "I cannot access required software.",
+      "answer": "Submit an IT support request for software installation and permissions."
+    },
+    {
+      "id": 19,
+      "question": "My VPN access is not working.",
+      "answer": "Verify your credentials and contact IT support for troubleshooting."
+    },
+    {
+      "id": 20,
+      "question": "I am unable to access internal training modules.",
+      "answer": "Ensure your account permissions are active and contact learning support."
+    },
+    {
+      "id": 21,
+      "question": "My internship start date seems incorrect.",
+      "answer": "Contact HR to verify your assigned internship schedule."
+    },
+    {
+      "id": 22,
+      "question": "I missed orientation day.",
+      "answer": "Contact HR immediately to arrange access to orientation materials."
+    },
+    {
+      "id": 23,
+      "question": "I need to request leave during my internship.",
+      "answer": "Submit a leave request through the intern portal and notify your supervisor."
+    },
+    {
+      "id": 24,
+      "question": "My leave request was not approved.",
+      "answer": "Discuss the request with your supervisor to understand available options."
+    },
+    {
+      "id": 25,
+      "question": "I cannot record my attendance.",
+      "answer": "Verify system access and contact HR if the attendance platform is unavailable."
+    },
+    {
+      "id": 26,
+      "question": "My attendance record is incorrect.",
+      "answer": "Report the discrepancy to HR with supporting details."
+    },
+    {
+      "id": 27,
+      "question": "I have not received my stipend payment.",
+      "answer": "Verify your banking information and contact payroll support."
+    },
+    {
+      "id": 28,
+      "question": "My stipend amount appears incorrect.",
+      "answer": "Contact payroll with your payment details for review."
+    },
+    {
+      "id": 29,
+      "question": "I need to update my bank account information.",
+      "answer": "Submit the updated banking details through the HR portal."
+    },
+    {
+      "id": 30,
+      "question": "I have not received reimbursement for expenses.",
+      "answer": "Verify that receipts were submitted and contact finance support."
+    },
+    {
+      "id": 31,
+      "question": "I need housing assistance.",
+      "answer": "Contact intern services for available housing resources and recommendations."
+    },
+    {
+      "id": 32,
+      "question": "My assigned housing is unavailable.",
+      "answer": "Notify intern services immediately for alternative arrangements."
+    },
+    {
+      "id": 33,
+      "question": "I need transportation support.",
+      "answer": "Check intern benefits or contact HR regarding transportation allowances."
+    },
+    {
+      "id": 34,
+      "question": "I cannot access company transportation services.",
+      "answer": "Verify eligibility and contact transportation services."
+    },
+    {
+      "id": 35,
+      "question": "I would like to switch internship teams.",
+      "answer": "Discuss your request with your supervisor and HR representative."
+    },
+    {
+      "id": 36,
+      "question": "I am not receiving enough work assignments.",
+      "answer": "Speak with your mentor or supervisor regarding additional responsibilities."
+    },
+    {
+      "id": 37,
+      "question": "I need clarification on my project goals.",
+      "answer": "Schedule a meeting with your mentor or project manager."
+    },
+    {
+      "id": 38,
+      "question": "I am experiencing conflicts with a team member.",
+      "answer": "Discuss concerns with your supervisor or HR representative."
+    },
+    {
+      "id": 39,
+      "question": "I need additional training resources.",
+      "answer": "Request access to learning materials through your mentor or training coordinator."
+    },
+    {
+      "id": 40,
+      "question": "I cannot attend a mandatory training session.",
+      "answer": "Notify your supervisor and request an alternative session."
+    },
+    {
+      "id": 41,
+      "question": "I would like to extend my internship.",
+      "answer": "Submit an extension request through your supervisor before the internship end date."
+    },
+    {
+      "id": 42,
+      "question": "My internship end date is incorrect.",
+      "answer": "Contact HR to verify and update your internship records."
+    },
+    {
+      "id": 43,
+      "question": "I have not received my internship certificate.",
+      "answer": "Certificates are issued after successful completion. Contact HR if delayed."
+    },
+    {
+      "id": 44,
+      "question": "My internship certificate contains incorrect information.",
+      "answer": "Submit a correction request to HR with supporting documentation."
+    },
+    {
+      "id": 45,
+      "question": "I need a recommendation letter.",
+      "answer": "Request a recommendation from your supervisor after completing the internship."
+    },
+    {
+      "id": 46,
+      "question": "I cannot access the internship feedback form.",
+      "answer": "Verify portal access and contact intern support if necessary."
+    },
+    {
+      "id": 47,
+      "question": "I have not received my performance evaluation.",
+      "answer": "Performance evaluations are usually shared near the internship end date."
+    },
+    {
+      "id": 48,
+      "question": "I want to apply for a full-time position.",
+      "answer": "Visit the careers portal and review available opportunities for graduates."
+    },
+    {
+      "id": 49,
+      "question": "I need proof of internship completion.",
+      "answer": "Request an official completion letter from HR."
+    },
+    {
+      "id": 50,
+      "question": "I am unsure whom to contact for support.",
+      "answer": "Contact the internship support team or HR helpdesk for assistance."
+    }
+  ]
+}
